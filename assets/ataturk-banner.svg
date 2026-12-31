@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090a0d"/><stop offset=".58" stop-color="#202024"/><stop offset="1" stop-color="#08090c"/></linearGradient>
+ <linearGradient id="red" x2="1" y2="1"><stop stop-color="#7d101a"/><stop offset="1" stop-color="#e02a38"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#6d1820" stop-opacity=".5"/><stop offset="1" stop-color="#08090c" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="320" fill="url(#bg)"/><rect width="1200" height="320" fill="url(#glow)"/>
+<path d="M0 245 Q170 180 330 232 T660 218 T930 230 T1200 190 V320 H0Z" fill="#050608" opacity=".8"/>
+<path d="M0 0H1200V320H920Q1010 250 955 190Q890 110 850 0Z" fill="url(#red)" opacity=".86"/>
+<path d="M0 260L160 225 270 245 390 205 520 245 660 212 790 250 920 215" fill="none" stroke="#85858a" stroke-opacity=".15" stroke-width="2"/>
+<g fill="#e8e8e8" opacity=".95" transform="translate(1000 130)"><circle r="66"/><circle cx="24" cy="-13" r="55" fill="#9b1c28"/><path d="M55 -67L68 -30 108 -30 76 -7 88 31 55 8 22 31 34 -7 2 -30 42 -30Z" fill="#f4f1ed"/></g>
+<g fill="#090a0d" opacity=".96">
+ <path d="M675 320V230Q682 195 720 177L760 162 781 122Q790 82 826 73Q864 65 885 94Q902 120 891 153L918 178 967 200Q1002 218 1010 260V320Z"/>
+ <path d="M785 95Q790 52 834 42Q879 34 902 70Q875 56 850 68Q826 83 821 108Z"/>
+ <path d="M796 137Q818 124 842 132Q864 139 881 127Q871 156 847 161Q822 165 796 151Z"/>
+ <path d="M812 178Q852 190 894 174L918 199 888 220 825 213 790 197Z"/>
+</g>
+<g fill="#f2f0ed" font-family="Georgia,serif">
+ <text x="64" y="104" font-size="37" font-style="italic">Ne mutlu Türküm diyene.</text>
+ <text x="66" y="151" font-size="22" opacity=".82">— Mustafa Kemal Atatürk</text>
+</g>
+<text x="65" y="255" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="7">KIYANC</text>
+<text x="69" y="286" fill="#c6c6c9" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">DEVELOPER  •  GAME DEVELOPER  •  CREATIVE BUILDER</text>
+<path d="M64 303H430" stroke="#c92332" stroke-width="4"/>
+</svg>
