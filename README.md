@@ -1,65 +1,69 @@
-<!--
-  Kiyanc — GitHub Profile README
-  Theme: monochrome / crimson / Atatürk
--->
-
 <div align="center">
-
-# KIYANC
-
-### Developer · Game Developer · Creative Builder
-
-<br/>
-
-**“Ne mutlu Türküm diyene.”**
-
-*— Mustafa Kemal Atatürk*
-
-<br/>
-
-[![Spotify Widget](https://img.shields.io/badge/Featured_Project-Spotify--Widget-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://github.com/Kiyanc/Spotify-Widget)
-[![GitHub](https://img.shields.io/badge/GitHub-Kiyanc-181717?style=for-the-badge&logo=github)](https://github.com/Kiyanc)
-
+  <img src="assets/ataturk-banner.svg" alt="Atatürk and Turkish flag — Kiyanc profile banner" width="100%" />
+  <br/>
+  <h2>Developer · Gamer · Dreamer</h2>
+  <p><b>🇹🇷 Türkiye</b> &nbsp;•&nbsp; Software &nbsp;•&nbsp; Game Development &nbsp;•&nbsp; Creative Projects</p>
+  <a href="https://github.com/Kiyanc/Spotify-Widget">
+    <img src="https://img.shields.io/badge/FEATURED_PROJECT-Spotify--Widget-9b1c28?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify Widget"/>
+  </a>
+  <a href="https://github.com/Kiyanc">
+    <img src="https://img.shields.io/badge/GITHUB-Kiyanc-202127?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </div>
 
 ---
 
-## About
+<table>
+<tr>
+<td width="62%" valign="top">
 
-- 🇹🇷 Based in Türkiye
-- 💻 Interested in software, interactive experiences and game development
-- 🎮 Exploring Unreal Engine and game systems
-- 🎧 Building creative tools for streaming and everyday use
-
-## Featured Project
+## 📌 Featured Project
 
 ### 🎵 Spotify Widget
-A customizable Spotify now-playing widget designed for OBS and streaming setups.
 
-- Seasonal visual themes
-- Live track and artist information
-- Album artwork and playback progress
-- Personal Spotify connection for each user
+A modern, seasonal Spotify now-playing widget for OBS and streaming.
 
-[**View Spotify Widget →**](https://github.com/Kiyanc/Spotify-Widget)
+- Live song, artist and album artwork
+- Playback progress and track timing
+- Automatic seasonal themes
+- Personal Spotify account connection
 
-## Current Interests
+[**Explore the project →**](https://github.com/Kiyanc/Spotify-Widget)
 
-- Unreal Engine
+## ⚙️ Interests
+
+- Unreal Engine & game development
 - C++ and JavaScript
-- Game development
-- UI design and creative coding
+- Interface design
+- Creative tools and streaming
 
----
+</td>
+<td width="38%" valign="top">
 
-<div align="center">
+## About
 
 **“En büyük eserim, Türkiye Cumhuriyeti'dir.”**
 
 *— Mustafa Kemal Atatürk*
 
-<br/>
+---
 
-<sub>Built with curiosity, discipline and a love for creating.</sub>
+🇹🇷 **Location**  
+Türkiye
 
+💻 **Focus**  
+Development & creative technology
+
+🎮 **Currently exploring**  
+Game development with Unreal Engine
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+  <h3>“Ne mutlu Türküm diyene.”</h3>
+  <sub>Built with curiosity, discipline and a love for creating.</sub>
 </div>
