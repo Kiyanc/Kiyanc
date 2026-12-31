@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="assets/ataturk-banner.svg" alt="Atatürk and Turkish flag — Kiyanc profile banner" width="100%" />
-  <br/>
+<br/>
   <h2>Developer · Gamer · Dreamer</h2>
   <p><b>🇹🇷 Türkiye</b> &nbsp;•&nbsp; Software &nbsp;•&nbsp; Game Development &nbsp;•&nbsp; Creative Projects</p>
   <a href="https://github.com/Kiyanc/Spotify-Widget">
